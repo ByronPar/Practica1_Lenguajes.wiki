@@ -9,12 +9,16 @@
 - [Casos de Uso](#Casos-de-Uso-Compatible)
 - [Propuesta](#Propuesta)
     - [Arquitectura](#Arquitectura)
-    - [Fase1](#Fase-1-descripcion-(Este Documento))
+    - [Fase1](#Fase-1-descripcion)
 
 ### Definiciones y acronimos
-**Note: algunos de estos terminos requieren conocimiento previo del lenguaje de programación Python asi como el IDE utilizado (PyCharm) https://www.python.org/doc/
+**Note: algunos de estos terminos requieren conocimiento previo del lenguaje de programación Python asi como el IDE utilizado (PyCharm) 
+
+
+https://www.python.org/doc/
 
 https://www.jetbrains.com/es-es/pycharm/**
+
 
 - POO: Programación Orientada a Objetos , Paradigma.
 - ML: Lenguaje de Programación
