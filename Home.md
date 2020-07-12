@@ -1,15 +1,15 @@
 # Diseño programa Multitareas
 ### Indice de Contenido
-- [Definiciones y acronimos](#Definiciones y acronimos)
+- [Definiciones y acronimos](#Definiciones-y-acronimos)
 - [Resumen](#Resumen)
-- [Metas / Objetivos](#Metas / Objetivos)
-- [Desarrollador](#A quien interese)
+- [Metas / Objetivos](#Metas-/-Objetivos)
+- [Desarrollador](#A-quien-interese)
 - [Suposiciones](#Suposiciones)
-- [Limitaciones](#Limitaciones e incógnitas)
-- [Casos de Uso](#Casos de Uso Compatible)
+- [Limitaciones](#Limitaciones-e-incógnitas)
+- [Casos de Uso](#Casos-de-Uso-Compatible)
 - [Propuesta](#Propuesta)
-    - [Arquitectura]( #Arquitectura)
-    - [Fase1]( #Fase 1 descripcion (Este Documento)
+    - [Arquitectura](#Arquitectura)
+    - [Fase1](#Fase-1-descripcion-(Este Documento)
 
 ### Definiciones y acronimos
 **Note: algunos de estos terminos requieren conocimiento previo del lenguaje de programación Python asi como el IDE utilizado (PyCharm) https://www.python.org/doc/
